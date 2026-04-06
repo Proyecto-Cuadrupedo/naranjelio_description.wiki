@@ -1,9 +1,9 @@
 # Naranjelio Description — Wiki
 
-Bienvenido a la documentación del paquete `naranjelio_description`.
+Welcome to the documentation for the `naranjelio_description` package.
 
-## Páginas
+## Pages
 
-- [[Instalación y Setup]]
-- [[Correr la Simulación]]
-- [[Algoritmos de Caminata]]
+- [[Installation and Setup]]
+- [[Running the Simulation]]
+- [[Walking Algorithms]]
